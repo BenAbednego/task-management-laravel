@@ -1,14 +1,4 @@
-:root {
-    --indigo: #2f57ff;
-    --indigo-dark: #2446d6;
-    --bg: #f6f8ff;
-    --card: #ffffff;
-    --text: #111827;
-    --muted: #6b7280;
-    --border: #e5e7eb;
-    --shadow: 0 10px 25px rgba(17, 24, 39, 0.08);
-    --radius: 14px;
-}
+
 
 * {
     box-sizing: border-box;
@@ -51,7 +41,7 @@ body {
 
 .chip {
     font-size: 12px;
-    background: rgba(47, 87, 255, .1);
+    background: rgb(160, 148, 148);
     color: var(--indigo-dark);
     padding: 6px 10px;
     border-radius: 999px;
@@ -100,17 +90,19 @@ main.container {
     text-align: left;
     padding: 12px 12px;
     background: var(--indigo);
-    color: white;
+    color: rgb(0, 0, 0);
     font-weight: 700;
     font-size: 14px;
 }
 
 .table th:first-child {
-    border-top-left-radius: 10px;
+    border-top-left-radius: 12px;
+    border-bottom-left-radius: 12px;
+    border-bottom-right-radius: 12px;
 }
 
 .table th:last-child {
-    border-top-right-radius: 10px;
+    border-top-right-radius: 12px;
 }
 
 .table td {
@@ -195,7 +187,7 @@ main.container {
 }
 
 .error {
-    color: #b91c1c;
+    color: #920000;
     font-size: 13px;
     margin-top: 4px;
 }

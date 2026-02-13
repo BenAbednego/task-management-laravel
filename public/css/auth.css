@@ -1,0 +1,65 @@
+/* Reset & Base */
+
+:root {
+    --text: rgb(255, 114, 114);
+}
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Times New Roman", serif;
+    background-color: #065f46;
+    color: var(--text);
+    line-height: 1.6;
+}
+
+.auth-wrap {
+    display: flex;
+    justify-content: left;
+    align-items: center;
+    height: 50vh;
+    background-color: #065f46;
+    
+}
+
+.auth-card {
+    background: #ffffff;
+    border: 2px solid rgb(0, 0, 0);
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    border-radius: 8px;
+    padding: 50px;
+    width: 400px;
+    flex: 1;
+    
+}   
+
+.h1 {
+    font-size: 32px;
+    margin-bottom: 20px;
+    color: #111827;
+    text-align: center;
+}
+
+.p {
+    margin-bottom: 15px;
+    color: #374151;
+    text-align: left;
+}
+
+.auth-image{
+  border: 0px solid #000000;
+  border-radius: 10px;
+  width: 300px;
+  height: 400px;
+  margin-right: 50px;
+  flex: 1;
+  justify-content: center;
+  border-radius: 8px;
+}
+
+
+
+
